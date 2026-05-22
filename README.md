@@ -2,6 +2,8 @@
 
 A production-grade, custom-engineered cognitive agent loop designed from scratch in Python to solve multi-step search, retrieval, planning, and database-persisted tasks cleanly and sequentially.
 
+**[Watch the Demo Video on YouTube](https://youtu.be/T-D8rLZqPa0)**
+
 ---
 
 ## 1. System Overview & Architecture
