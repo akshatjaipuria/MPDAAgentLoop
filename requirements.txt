@@ -1,0 +1,15 @@
+pydantic
+httpx
+mcp
+python-dotenv
+ddgs
+tavily-python
+crawl4ai
+playwright
+trafilatura
+lxml_html_clean
+truststore
+
+
+
+
